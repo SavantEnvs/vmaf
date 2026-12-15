@@ -1,0 +1,4 @@
+float_adm=adm_enhn_gain_limit=1.0
+float_vif=vif_kernelscale=1.5
+float_ms_ssim=enable_lcs=true
+float_ssim=enable_db=true

@@ -1,0 +1,9 @@
+project: savantenvs/vmaf
+target: fuzz_cambi
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cambi/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_cambi
+    libfuzzer: true
+    timeout: 10

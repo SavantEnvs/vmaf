@@ -1,0 +1,4 @@
+adm=adm_csf_mode=1:adm_norm_view_dist=3.0:name=adm_custom
+vif=vif_skip_scale0=true
+psnr_hvs
+ssim

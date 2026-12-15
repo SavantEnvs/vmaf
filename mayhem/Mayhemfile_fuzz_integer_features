@@ -1,0 +1,9 @@
+project: savantenvs/vmaf
+target: fuzz_integer_features
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_integer_features/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_integer_features
+    libfuzzer: true
+    timeout: 10

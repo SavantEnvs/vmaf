@@ -1,0 +1,3 @@
+# Dockerfile-specific ignore file (BuildKit uses it instead of the root .dockerignore, which
+# upstream ships with `.git` excluded; the commit image must carry the full history).
+build/
